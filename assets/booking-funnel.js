@@ -165,8 +165,14 @@
     this.render();
   }
 
+  // Pasos del embudo para el A/B (ver assets/ab.js): se cuentan una sola vez
+  // por visitante y por variante, al llegar a cada paso.
+  var AB_STEP = { 4: 'contacto', 7: 'califico', blocked: 'descalificado', 8: 'agendo' };
+
   BookingFunnel.prototype.setState = function (patch) {
+    var antes = this.state.step;
     Object.assign(this.state, patch);
+    if (this.state.step !== antes && AB_STEP[this.state.step] && window.CamelionAB) window.CamelionAB.track(AB_STEP[this.state.step]);
     this.render();
     // Efectos secundarios DESPUÉS de que el render termine, nunca durante
     // — dispararlos desde adentro de un renderX() (que corre en medio de
