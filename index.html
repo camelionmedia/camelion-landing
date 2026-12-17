@@ -159,6 +159,7 @@ input,select,textarea{background:#0B100E;border:1px solid var(--edge);color:var(
 footer{padding:36px 0;color:var(--mut);font-size:14px;text-align:center}
 
 [hidden]{display:none!important}
+#vsl[data-src=""]{display:none}
 .hero .gtee{display:flex;width:fit-content;margin:22px auto 0}
 .wz select.big{font-size:18px;padding:18px 14px;border-radius:14px}
 .wz .tel{display:grid;grid-template-columns:132px 1fr;gap:10px;margin-top:12px}
@@ -193,7 +194,7 @@ fbq('init','1226630459322247');fbq('track','PageView');
 <h1>Clientes nuevos <span class="acc">todas las semanas.</span></h1>
 <p class="lead">Somos una agencia de adquisición de clientes. Encontramos dónde se traba tu negocio y lo destrabamos en 90 días.</p>
 <div class="gtee"><svg viewBox="0 0 24 24" fill="none" stroke="#4FE07A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Garantía por escrito: si no llegamos al número, seguimos gratis.</div>
-<!-- VSL: cuando esté en VTurb, pegar acá el embed (16:9, max-width 760px) -->
+<!-- VSL: para prenderlo, poner la URL del .mp4 en data-src (y opcional data-poster) --><div id="vsl" data-src="" data-ver="v1"></div>
 <a class="btn" href="#form" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'});return false;">Quiero ver si mi negocio califica</a>
 </div></section>
 
@@ -324,6 +325,7 @@ fbq('init','1226630459322247');fbq('track','PageView');
 <script defer src="/assets/utm-tracking.js"></script>
 <script defer src="/assets/ab.js"></script>
 <script defer src="/v3/sistema.js"></script>
+<script defer src="/v3/vsl.js"></script>
 <script>fetch('/api/track-visit',{method:'POST'}).catch(function(){});</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>

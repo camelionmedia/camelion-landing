@@ -32,7 +32,7 @@
   function answers(){var o={};Q.forEach(function(q){if(q.k!=='contacto'&&A[q.k])o[q.k]=A[q.k];});return o;}
   function contact(){return {name:A.nombre,email:A.mail,phone:A.phone};}
   function post(action, extra){
-    return fetch(API+'?action='+action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign(contact(),attrib(),extra||{}))})
+    return fetch(API+'?action='+action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign(contact(),attrib(),{vsl:window.CamelionVSL?window.CamelionVSL.info():null},extra||{}))})
       .then(function(r){return r.json().then(function(d){if(!r.ok||!d.success)throw new Error(d.error||'Algo falló. Probá de nuevo.');return d;});});
   }
   function err(t){var m=$('msg');m.style.display=t?'block':'none';m.textContent=t||'';}
