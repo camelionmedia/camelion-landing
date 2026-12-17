@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reunión agendada · Camelion</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Tu reunión con Camelion quedó agendada.">
+<meta name="ab-exp" content="sistema-2027">
+<meta name="ab-variant" content="v3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/v3/sistema.css">
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1226630459322247');fbq('track','PageView');
+// Schedule NO se dispara desde el navegador: lo manda el worker, solo en reservas calificadas.
+</script>
+</head>
+<body>
+<section style="border:0;padding-top:56px"><div class="wrap" style="max-width:820px">
+<p class="eyebrow">Reunión agendada</p>
+<h2>Listo. <span class="acc">Ya casi estás.</span></h2>
+<div class="sum" id="sum" hidden><b id="cuando"></b><span>Te mandamos el link por correo. También podés <a id="link" target="_blank" rel="noopener">guardarlo desde acá</a>.</span></div>
+<a class="wa" target="_blank" rel="noopener" href="https://api.whatsapp.com/send?phone=15054852254&text=Buenas!%20Quiero%20confirmar%20mi%20reuni%C3%B3n%20con%20Camelion">Confirmar mi reunión por WhatsApp</a>
+<p class="hint" style="margin-top:10px;color:var(--mut);font-size:14px">Mandanos un mensaje para confirmar tu lugar. Son 10 segundos.</p>
+<h3 style="margin-top:44px">Lo que pasa ahora</h3>
+<ul class="ck" style="margin-top:12px">
+<li>Te llega un correo con la confirmación y el link de la videollamada.</li>
+<li>El día anterior y una hora antes te mandamos un recordatorio.</li>
+<li>Prepará los números de tu negocio: precio, cuántos clientes cerrás por mes y cuánto invertís hoy en pauta.</li>
+<li>Si no podés venir, respondé el correo y lo movemos.</li></ul>
+<div id="mas" hidden>
+<h3 style="margin-top:44px">5 preguntas más, 2 minutos</h3>
+<p style="color:var(--mut)">Así llegamos a la reunión con tu diagnóstico empezado.</p>
+<div id="wz" class="wz" style="min-height:0"><div class="bar"><i id="bar"></i></div><div id="q"></div>
+<div class="nav"><button type="button" class="back" id="back">← Atrás</button><span id="cnt"></span></div><div id="msg"></div></div>
+</div>
+</div></section>
+<footer>Camelion · Sistema de Clientes</footer>
+
+<script src="/assets/utm-tracking.js"></script>
+<script src="/assets/ab.js"></script>
+<script src="/v3/gracias.js"></script>
+<script>fetch('/api/track-visit',{method:'POST'}).catch(function(){});</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

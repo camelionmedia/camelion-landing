@@ -1,11 +1,38 @@
 {
   "rewrites": [
-    { "source": "/guia-editor", "destination": "/guia-editor.html" },
-    { "source": "/guia-cliente", "destination": "/guia-cliente.html" },
-    { "source": "/guia-closers", "destination": "/guia-closers.html" }
+    {
+      "source": "/guia-editor",
+      "destination": "/guia-editor.html"
+    },
+    {
+      "source": "/guia-cliente",
+      "destination": "/guia-cliente.html"
+    },
+    {
+      "source": "/guia-closers",
+      "destination": "/guia-closers.html"
+    }
   ],
   "redirects": [
-    { "source": "/agendar", "destination": "/", "permanent": false },
-    { "source": "/agendar/:path*", "destination": "/", "permanent": false }
+    {
+      "source": "/agendar",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/agendar/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/v1",
+      "destination": "/v3/",
+      "permanent": false
+    },
+    {
+      "source": "/v2",
+      "destination": "/v3/",
+      "permanent": false
+    }
   ]
 }
