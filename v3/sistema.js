@@ -13,7 +13,7 @@
     {k:'probado',t:'¿Qué probaste hasta ahora para resolverlo?',type:'text',ph:'Ej.: un trafficker, un lanzamiento, un setter, nada todavía',hint:'Así no te proponemos algo que ya no te funcionó.'},
     {k:'ticket',t:'¿Cuál es el precio de lo que vendés?',type:'opt',o:[['Menos de USD 1.000',0],['USD 1.000 a 3.000',1],['USD 3.000 a 10.000',1],['Más de USD 10.000',1]]},
     {k:'testi',t:'¿Tenés testimonios o casos de éxito de clientes?',type:'opt',o:[['Sí, en video',1],['Sí, escritos o capturas',1],['Todavía no',0]]},
-    {k:'como',t:'¿Cómo cerrás hoy tus ventas?',type:'opt',o:[['Por llamada, Google Meet o Zoom',1],['Por WhatsApp o mensajes',0],['En persona, en mi local',0],['Todavía no vendo',0]]},
+    {k:'como',t:'¿Cómo cerrás hoy tus ventas?',type:'opt',o:[['Por llamada, Google Meet o Zoom',1],['Por WhatsApp o mensajes',1],['En persona, en mi local',0],['Todavía no vendo',0]]},
     {k:'pauta',t:'¿Cuánto podés invertir en pauta al mes?',type:'opt',o:[['Menos de USD 1.000',0],['USD 1.000 a 2.000',1],['USD 2.000 a 5.000',1],['Más de USD 5.000',1]]}
   ];
   var CC = [['+54','🇦🇷'],['+34','🇪🇸'],['+52','🇲🇽'],['+57','🇨🇴'],['+56','🇨🇱'],['+51','🇵🇪'],['+593','🇪🇨'],['+598','🇺🇾'],['+1','🇺🇸'],['+506','🇨🇷'],['+507','🇵🇦'],['+502','🇬🇹'],['+503','🇸🇻'],['+504','🇭🇳'],['+591','🇧🇴'],['+595','🇵🇾'],['+58','🇻🇪'],['','🌎']];
